@@ -1,8 +1,8 @@
 # PowerShell Active Directory Toolkit
 
-A collection of PowerShell scripts for everyday Active Directory administration, built and tested against my [Active Directory Home Lab](https://github.com/adriands95/Active-Directory-Home-Lab) (Windows Server 2019 domain controller, `mydomain.com`).
+A collection of PowerShell scripts for everyday Active Directory administration, built for my [Active Directory Home Lab](https://github.com/adriands95/Active-Directory-Home-Lab) (Windows Server 2019 domain controller, `mydomain.com`).
 
-These scripts automate the repetitive tasks an IT support / sysadmin handles weekly: onboarding users in bulk, finding stale accounts before they become a security risk, and reporting on password expiry and account lockouts.
+These scripts automate the repetitive account tasks I practiced in my lab: onboarding users in bulk, finding stale accounts before they become a security risk, and reporting on password expiry and account lockouts.
 
 ## Scripts
 
